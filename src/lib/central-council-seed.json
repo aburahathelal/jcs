@@ -1,0 +1,1022 @@
+﻿{
+    "value":  [
+                  {
+                      "id":  1,
+                      "position":  "সভাপতি",
+                      "name":  "আবু বাকের মজুমদার (নির্বাচিত)",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  2,
+                      "position":  "সিনিয়র সহ সভাপতি",
+                      "name":  "আহসান লাবিব",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  3,
+                      "position":  "সিনিয়র সহ সভাপতি",
+                      "name":  "রাফিয়া রেহনুমা হৃদি",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  4,
+                      "position":  "সহ সভাপতি",
+                      "name":  "লিমন মাহমুদ হাসান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  5,
+                      "position":  "সহ সভাপতি",
+                      "name":  "নীরব হাসান সুজন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  6,
+                      "position":  "সহ সভাপতি",
+                      "name":  "মোফাজ্জল হোসেন সাদাত",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  7,
+                      "position":  "সহ সভাপতি",
+                      "name":  "এস এম আমিনুল ইসলাম",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  8,
+                      "position":  "সহ সভাপতি",
+                      "name":  "জাহেদ হাসান ফরহাদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  9,
+                      "position":  "সহ সভাপতি",
+                      "name":  "আহনাফ জামান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  10,
+                      "position":  "সহ সভাপতি",
+                      "name":  "সাব্বির আহমেদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  11,
+                      "position":  "সহ সভাপতি",
+                      "name":  "আশরাফুল ইসলাম আরিফ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  12,
+                      "position":  "সহ সভাপতি",
+                      "name":  "ফারহান হাসান বর্ণ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  13,
+                      "position":  "সহ সভাপতি",
+                      "name":  "আল শাহরিয়ার মেহেরাজ মিথুন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  14,
+                      "position":  "সহ সভাপতি",
+                      "name":  "মঞ্জুরুল ইসলাম পাভেল",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  15,
+                      "position":  "সহ সভাপতি",
+                      "name":  "তানভীর আহমেদ চৌধুরী",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  16,
+                      "position":  "সহ সভাপতি",
+                      "name":  "রাইয়ান রহমান ইরাত",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  17,
+                      "position":  "সহ সভাপতি",
+                      "name":  "মোঃ সামির সাদিক",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  18,
+                      "position":  "সহ সভাপতি",
+                      "name":  "গোলাম কিবরিয়া অপু",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  19,
+                      "position":  "সহ সভাপতি",
+                      "name":  "মো. মুহতাসিম ফুয়াদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  20,
+                      "position":  "সাধারণ সম্পাদক",
+                      "name":  "তাহমীদ আল মুদ্দাসসির চৌধুরী (নির্বাচিত)",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  21,
+                      "position":  "সিনিয়র যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "খান তালাত মাহমুদ রাফি",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  22,
+                      "position":  "সিনিয়র যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "মোঃ সাইফুল্লাহ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  23,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "মাহফুজুর রহমান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  24,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "শ্যামলী সুলতানা জেদনী",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  25,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "রওনক জাহান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  26,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "মোঃ মারুফ হাসান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  27,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "শাকিল আহমেদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  28,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "মুসফিক হাসান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  29,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "সাজ্জাদ হোসাইন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  30,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "খালেদ সাইফুল্লাহ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  31,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "মোঃ তৌকি",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  32,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "আবরার কাওসার",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  33,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "রানা রবি দাস",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  34,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "রিফাত রহমান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  35,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "আতিক মুন্সি",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  36,
+                      "position":  "যুগ্ম সাধারণ সম্পাদক",
+                      "name":  "তাওহীদুল ইসলাম",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  37,
+                      "position":  "সাংগঠনিক সম্পাদক",
+                      "name":  "আবু তৌহিদ মোঃ সিয়াম (নির্বাচিত)",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  38,
+                      "position":  "সাংগঠনিক সম্পাদক (ঢাকা বিভাগ)",
+                      "name":  "ফারহান ইশরাক হিমেল",
+                      "committeeName":  "ঢাকা বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  39,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (ঢাকা বিভাগ)",
+                      "name":  "আসিফুর রহমান আসিফ",
+                      "committeeName":  "ঢাকা বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  40,
+                      "position":  "সাংগঠনিক সম্পাদক (ময়মনসিংহ বিভাগ)",
+                      "name":  "সাকিব উল হাসান",
+                      "committeeName":  "ময়মনসিংহ বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  41,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (ময়মনসিংহ বিভাগ)",
+                      "name":  "মোঃ আতাউল্লাহ",
+                      "committeeName":  "ময়মনসিংহ বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  42,
+                      "position":  "সাংগঠনিক সম্পাদক (সিলেট বিভাগ)",
+                      "name":  "তৌফিক এলাহী তাকরীম",
+                      "committeeName":  "সিলেট বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  43,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (সিলেট বিভাগ)",
+                      "name":  "সিদ্দিকী আবুল আলা",
+                      "committeeName":  "সিলেট বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  44,
+                      "position":  "সাংগঠনিক সম্পাদক (রাজশাহী বিভাগ)",
+                      "name":  "রাকিবুল ইসলাম সবুজ",
+                      "committeeName":  "রাজশাহী বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  45,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (রাজশাহী বিভাগ)",
+                      "name":  "এ এম জেড শাহরিয়ার জুহিন",
+                      "committeeName":  "রাজশাহী বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  46,
+                      "position":  "সাংগঠনিক সম্পাদক (রংপুর বিভাগ)",
+                      "name":  "মোঃ আরশাদ হুসাইন",
+                      "committeeName":  "রংপুর বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  47,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (রংপুর বিভাগ)",
+                      "name":  "মোঃ জামিউল ইসলাম",
+                      "committeeName":  "রংপুর বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  48,
+                      "position":  "সাংগঠনিক সম্পাদক (ফরিদপুর বিভাগ)",
+                      "name":  "মো. নাহিদ হাসান নাঈম",
+                      "committeeName":  "ফরিদপুর বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  49,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (ফরিদপুর বিভাগ)",
+                      "name":  "মোঃ হিমেল খান",
+                      "committeeName":  "ফরিদপুর বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  50,
+                      "position":  "সাংগঠনিক সম্পাদক (কুমিল্লা বিভাগ)",
+                      "name":  "রাকিবুল ইসলাম হৃদয়",
+                      "committeeName":  "কুমিল্লা বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  51,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (কুমিল্লা বিভাগ)",
+                      "name":  "মশিউর রহমান আবেদ",
+                      "committeeName":  "কুমিল্লা বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  52,
+                      "position":  "সাংগঠনিক সম্পাদক (চট্টগ্রাম বিভাগ)",
+                      "name":  "নুরুল ইসলাম নাহিদ",
+                      "committeeName":  "চট্টগ্রাম বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  53,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (চট্টগ্রাম বিভাগ)",
+                      "name":  "জাবির খান",
+                      "committeeName":  "চট্টগ্রাম বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  54,
+                      "position":  "সাংগঠনিক সম্পাদক (বরিশাল বিভাগ)",
+                      "name":  "মোঃ আবু সাঈদ",
+                      "committeeName":  "বরিশাল বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  55,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (বরিশাল বিভাগ)",
+                      "name":  "মুইদ হাসান নিলয়",
+                      "committeeName":  "বরিশাল বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  56,
+                      "position":  "সাংগঠনিক সম্পাদক (খুলনা বিভাগ)",
+                      "name":  "আমিনুল ইসলাম",
+                      "committeeName":  "খুলনা বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  57,
+                      "position":  "সহ-সাংগঠনিক সম্পাদক (খুলনা বিভাগ)",
+                      "name":  "সুলতানা খাতুনে জান্নাত",
+                      "committeeName":  "খুলনা বিভাগ",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  58,
+                      "position":  "মুক্তিযুদ্ধ, জুলাই বিপ্লব, ইতিহাস ও ঐতিহ্য বিষয়ক সম্পাদক",
+                      "name":  "কামরুল হাসান রিয়াজ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  59,
+                      "position":  "উপ-মুক্তিযুদ্ধ, জুলাই বিপ্লব, ইতিহাস ও ঐতিহ্য বিষয়ক সম্পাদক",
+                      "name":  "লিখন ইসলাম",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  60,
+                      "position":  "দপ্তর সম্পাদক",
+                      "name":  "সরদার নাদিম মাহমুদ শুভ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  61,
+                      "position":  "উপ-দপ্তর সম্পাদক",
+                      "name":  "আব্দুর রফিক",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  62,
+                      "position":  "উপ-দপ্তর সম্পাদক",
+                      "name":  "মোঃ রেদওয়ান হোসেন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  63,
+                      "position":  "উপ-দপ্তর সম্পাদক",
+                      "name":  "ইসরাত জাহান লামিয়া",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  64,
+                      "position":  "প্রচার সম্পাদক",
+                      "name":  "আবু রাহাত হেলাল সিকদার",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  65,
+                      "position":  "উপ-প্রচার সম্পাদক",
+                      "name":  "মোঃ জামিল হোসাইন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  66,
+                      "position":  "প্রেস ও মিডিয়া সম্পাদক",
+                      "name":  "মোঃ মাহবুব আলম",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  67,
+                      "position":  "উপ-প্রেস ও মিডিয়া সম্পাদক",
+                      "name":  "ফোরকান রহমান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  68,
+                      "position":  "উপ-প্রেস ও মিডিয়া সম্পাদক",
+                      "name":  "আশরাফুল আলম হৃদয়",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  69,
+                      "position":  "অর্থ সম্পাদক",
+                      "name":  "মোঃ শাবাব হোসেন মেহের",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  70,
+                      "position":  "উপ-অর্থ সম্পাদক",
+                      "name":  "মুহাম্মদ সাজিদ আহসান রাফিউ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  71,
+                      "position":  "কর্মসূচী বাস্তবায়ন ও পরিকল্পনা সম্পাদক",
+                      "name":  "মাহদী হাসান মুন্না",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  72,
+                      "position":  "উপ-কর্মসূচী বাস্তবায়ন ও পরিকল্পনা সম্পাদক",
+                      "name":  "তাহমিদ হাসান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  73,
+                      "position":  "শিক্ষা, গবেষণা ও প্রশিক্ষণ বিষয়ক সম্পাদক",
+                      "name":  "আহমেদ সাজিদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  74,
+                      "position":  "উপ-শিক্ষা, গবেষণা ও প্রশিক্ষণ বিষয়ক সম্পাদক",
+                      "name":  "মাঈশা মাহা স্নেহা",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  75,
+                      "position":  "উপ-শিক্ষা, গবেষণা ও প্রশিক্ষণ বিষয়ক সম্পাদক",
+                      "name":  "আব্দুর রহমান রাকিব",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  76,
+                      "position":  "আন্তর্জাতিক বিষয়ক সম্পাদক",
+                      "name":  "শাহরিয়ার মোহাম্মদ ইয়ামিন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  77,
+                      "position":  "উপ-আন্তর্জাতিক বিষয়ক সম্পাদক",
+                      "name":  "মোনালিসা আহমেদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  78,
+                      "position":  "আইন ও মানবাধিকার সম্পাদক",
+                      "name":  "মিনহাজুল ইসলাম ফাহিদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  79,
+                      "position":  "উপ-আইন ও মানবাধিকার সম্পাদক",
+                      "name":  "মোঃ মাহবুব হাসান আকন্দ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  80,
+                      "position":  "ছাত্রী বিষয়ক সম্পাদক",
+                      "name":  "আছিয়া আক্তার রেমিজা",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  81,
+                      "position":  "উপ-ছাত্রী বিষয়ক সম্পাদক",
+                      "name":  "সাবরিনা বন্যা",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  82,
+                      "position":  "উপ-ছাত্রী বিষয়ক সম্পাদক",
+                      "name":  "ইসরাত জাহান মিতু",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  83,
+                      "position":  "তথ্য ও প্রযুক্তি বিষয়ক সম্পাদক",
+                      "name":  "খালেকুজ্জামান সোহান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  84,
+                      "position":  "উপ-তথ্য ও প্রযুক্তি বিষয়ক সম্পাদক",
+                      "name":  "আমিনুল ইসলাম",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  85,
+                      "position":  "মাদরাসা শিক্ষা বিষয়ক সম্পাদক",
+                      "name":  "ইমাম হাসান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  86,
+                      "position":  "উপ-মাদরাসা শিক্ষা বিষয়ক সম্পাদক",
+                      "name":  "মোঃ মুশফিকুর রহমান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  87,
+                      "position":  "কারিগরি শিক্ষা বিষয়ক সম্পাদক",
+                      "name":  "নাহিদ আলম আসিফ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  88,
+                      "position":  "সমাজসেবা, ত্রাণ ও দুর্যোগ বিষয়ক সম্পাদক",
+                      "name":  "মোহাম্মদ ফারুখ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  89,
+                      "position":  "উপ-সমাজসেবা, ত্রাণ ও দুর্যোগ বিষয়ক সম্পাদক",
+                      "name":  "লিটন আকন্দ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  90,
+                      "position":  "উপ-সমাজসেবা, ত্রাণ ও দুর্যোগ বিষয়ক সম্পাদক",
+                      "name":  "হাসান মাহমুদ সাকিব",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  91,
+                      "position":  "ধর্ম ও সম্প্রীতি বিষয়ক সম্পাদক",
+                      "name":  "আহমাদুল্লাহ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  92,
+                      "position":  "উপ-ধর্ম ও সম্প্রীতি বিষয়ক সম্পাদক",
+                      "name":  "মাবরুর বিন মাসউদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  93,
+                      "position":  "সাহিত্য ও সংস্কৃতি বিষয়ক সম্পাদক",
+                      "name":  "পলাশ বখতিয়ার",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  94,
+                      "position":  "উপ-সাহিত্য ও সংস্কৃতি বিষয়ক সম্পাদক",
+                      "name":  "কাজী আবদুর রাফি",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  95,
+                      "position":  "পাঠচক্র, গ্রন্থাগার ও প্রকাশনা বিষয়ক সম্পাদক",
+                      "name":  "মোঃ সাব্বির হোসেন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  96,
+                      "position":  "উপ-পাঠচক্র, গ্রন্থাগার ও প্রকাশনা বিষয়ক সম্পাদক",
+                      "name":  "জাহিদুল ইসলাম আশিক",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  97,
+                      "position":  "বিতর্ক বিষয়ক সম্পাদক",
+                      "name":  "রাকিব রহমান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  98,
+                      "position":  "উপ-বিতর্ক বিষয়ক সম্পাদক",
+                      "name":  "মোঃ নিশাদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  99,
+                      "position":  "ক্রীড়া সম্পাদক",
+                      "name":  "শুভ হোসেন রৌদ্র",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  100,
+                      "position":  "উপ-ক্রীড়া সম্পাদক",
+                      "name":  "এম আর ওয়ায়েস সাকিব",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  101,
+                      "position":  "সদস্য",
+                      "name":  "মিসবাহুর রহমান জাহিদ",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  102,
+                      "position":  "সদস্য",
+                      "name":  "মাশফিকুর রহমান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  103,
+                      "position":  "সদস্য",
+                      "name":  "মাহবুব আলম জয়",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  104,
+                      "position":  "সদস্য",
+                      "name":  "জাহানারা আক্তার চৌধুরী",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  105,
+                      "position":  "সদস্য",
+                      "name":  "নাহিয়ান আল রিদওয়ান",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  106,
+                      "position":  "সদস্য",
+                      "name":  "নিয়াজ মাহমুদ ইমন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  107,
+                      "position":  "সদস্য",
+                      "name":  "সুলাইমান হোসেন রাহাত",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  108,
+                      "position":  "সদস্য",
+                      "name":  "আসমাউল হক",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  109,
+                      "position":  "সদস্য",
+                      "name":  "আফসানা খানম",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  110,
+                      "position":  "সদস্য",
+                      "name":  "আরাফাত হোসাইন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  111,
+                      "position":  "সদস্য",
+                      "name":  "সায়মন শমিত জিয়ন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  112,
+                      "position":  "সদস্য",
+                      "name":  "নাজমুল হাসান ফয়সাল",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  },
+                  {
+                      "id":  113,
+                      "position":  "সদস্য",
+                      "name":  "মাহমুদ হাসান তুহিন",
+                      "committeeName":  "",
+                      "phone":  "",
+                      "responsibility":  "",
+                      "photo":  ""
+                  }
+              ],
+    "Count":  113
+}

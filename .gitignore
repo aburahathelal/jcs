@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+.data/
+.next-dev/
+.kombai/tmp/
+.kombai/canvas/
+.kombai/design-systems/
+.vscode/
+*.tsbuildinfo
+.env*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
